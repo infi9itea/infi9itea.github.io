@@ -6,7 +6,7 @@
 @font-face{font-family:"Tiro Bangla";font-weight:400;font-display:swap;src:url(assets/fonts/tiro-bangla-bengali-400-normal.woff2) format("woff2");unicode-range:U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
 :root{--paper:#f0e7d5;--deep:#e8ddc8;--ink:#2c2a24;--muted:#5a5448;--rule:#c9bba4;--rust:#94533d;--max:860px}
 *{box-sizing:border-box}
-body{margin:0;color:var(--ink);background:var(--paper);font:19px/1.6 "EB Garamond","Tiro Bangla",Georgia,serif;font-feature-settings:"liga","onum";min-height:100vh}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,"Tiro Bangla",sans-serif;min-height:100vh}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.1;background:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,rgba(80,65,42,.09) 32px)}
 a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 a:hover{color:var(--rust)}a:focus-visible{outline:1px dashed var(--rust);outline-offset:4px}
@@ -17,12 +17,12 @@ main{flex:1;padding:34px 0 40px}
 .header{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:18px 0 12px;border-bottom:1px solid var(--ink)}
 .site-title{font-weight:700;text-decoration:none}
 nav{display:flex;flex-wrap:wrap;gap:6px 18px}
-nav a,.eyebrow,.links,.project-kind,.project-links,.project-aside,.research-date,.record-row time,.footer,.contact-links,.aside-label,.doors span{font-family:"IBM Plex Mono","Courier New",monospace}
+nav a,.eyebrow,.links,.project-kind,.project-links,.project-aside,.research-date,.record-row time,.footer,.contact-links,.aside-label,.doors span{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 nav a{font-size:12.5px;letter-spacing:.01em;color:var(--muted);text-decoration:none;padding-bottom:2px}
 nav a:hover,nav a[aria-current]{color:var(--ink);border-bottom:1px solid var(--rust)}
 h1,h2,h3,h4{line-height:1.25;margin:0 0 .5em}
-.page-title{font-size:30px;font-variant:small-caps;letter-spacing:.04em;font-weight:400;padding-bottom:10px;border-bottom:3px double var(--rule);margin-bottom:26px}
-.sub{font-size:13px;font-family:"IBM Plex Mono","Courier New",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin:34px 0 14px;font-weight:400}
+.page-title{font-size:30px;letter-spacing:0;font-weight:400;padding-bottom:10px;border-bottom:3px double var(--rule);margin-bottom:26px}
+.sub{font-size:13px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin:34px 0 14px;font-weight:400}
 .pane+.pane{margin-top:6px}
 /* home */
 .intro-layout{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:32px;align-items:center}
@@ -35,7 +35,7 @@ h1,h2,h3,h4{line-height:1.25;margin:0 0 .5em}
 .doors{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .doors a{display:block;height:100%;padding:14px 16px;border:1px solid var(--rule);background:var(--deep);text-decoration:none}
 .doors a:hover{border-color:var(--rust);color:inherit}
-.doors b{display:block;font-weight:400;font-variant:small-caps;font-size:20px;letter-spacing:.04em}
+.doors b{display:block;font-weight:600;font-size:20px;letter-spacing:.04em}
 .doors span{font-size:12px;color:var(--muted)}
 /* work: card grid instead of long rows */
 #main .pane:has(.project-row){display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -73,7 +73,7 @@ h1,h2,h3,h4{line-height:1.25;margin:0 0 .5em}
 #main .pane:has(.project-row),.doors{grid-template-columns:1fr}
 .intro h1{font-size:30px}}
 
-[lang=bn]{font-family:"Tiro Bangla","Hind Siliguri",serif;font-feature-settings:normal;letter-spacing:0}
+[lang=bn]{font-family:"Tiro Bangla","Hind Siliguri",sans-serif;font-feature-settings:normal;letter-spacing:0}
 .intro h1{letter-spacing:-.01em;font-weight:500}
 .page-title,.doors b{font-weight:500}
 .project-row p,.hobby-row p,.skills-note p{font-size:16.5px}
@@ -84,6 +84,6 @@ nav a{font-size:13.5px}
 .sub,.aside-label,.project-kind{font-size:12.5px}
 .links,.contact-links,.project-links,.footer,.research-date,.record-row time,.doors span,.project-aside{font-size:13px}
 .blurb{font-size:16.5px!important;margin-bottom:8px!important}
-details{margin:2px 0 10px}summary{cursor:pointer;font-family:"IBM Plex Mono","Courier New",monospace;font-size:12.5px;color:var(--rust)}
+details{margin:2px 0 10px}summary{cursor:pointer;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:12.5px;color:var(--rust)}
 details p{margin-top:8px!important;color:var(--muted)}
 
